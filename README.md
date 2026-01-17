@@ -1,4 +1,10 @@
-## Hi there 👋
+## Yicheng Mao
+
+Undergraduate Student in Computer Science
+
+Contact me:
+- Personal email: myc20046@gmail.com
+- Edu email: tohsaka_myc@stu.pku.edu.cn
 
 <!--
 **riiiiiiin/riiiiiiin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
